@@ -1,0 +1,126 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+
+# Experiment results (keep structure, ignore data)
+results/*/
+!results/.gitkeep
+outputs/*/
+!outputs/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Plots and animations (optional - you may want to keep some)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+!docs/images/*.png
+!literature/figures/*.png
+
+# Data files (protect against accidental commits)
+*.edf
+*.mat
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.csv
+!**/example_data/*.csv
+
+# Configuration files with sensitive information
+*secret*
+*private*
+*credentials*
+
+# Coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Scientific computing
+*.npy
+*.npz
+*.mat
+*.h5
+
+# Documentation builds
+docs/_build/
+docs/build/
+
+# Backup files
+*.bak
+*.backup
+*~

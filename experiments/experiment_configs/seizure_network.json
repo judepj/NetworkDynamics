@@ -1,0 +1,39 @@
+{
+  "network": {
+    "type": "epileptor_seizure",
+    "num_nodes": 6,
+    "coupling_strength": 0.1,
+    "topology": "small_world",
+    "x0_mean": -1.4,
+    "x0_std": 0.05,
+    "heterogeneity": 0.02
+  },
+  "stimulation": {
+    "type": "pulse",
+    "target_nodes": [0],
+    "amplitude": 2.0,
+    "pulse_time": 10.0,
+    "pulse_width": 0.5,
+    "target_variable": 0
+  },
+  "simulation": {
+    "t_span": [0, 30],
+    "dt": 0.01,
+    "noise_level": 0.005,
+    "initial_conditions": "pre_ictal"
+  },
+  "analysis": {
+    "compute_synchronization": true,
+    "compute_connectivity": true,
+    "seizure_detection": true,
+    "stimulation_response": true
+  },
+  "visualization": {
+    "plot_topology": true,
+    "plot_dynamics": true,
+    "plot_synchronization": true,
+    "plot_stimulation_response": true,
+    "create_animation": true,
+    "save_plots": true
+  }
+}

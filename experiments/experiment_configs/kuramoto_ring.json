@@ -1,0 +1,30 @@
+{
+  "network": {
+    "type": "kuramoto_ring",
+    "num_nodes": 10,
+    "coupling_strength": 0.5,
+    "topology": "ring",
+    "omega_mean": 1.0,
+    "omega_std": 0.1
+  },
+  "stimulation": {
+    "type": "none"
+  },
+  "simulation": {
+    "t_span": [0, 20],
+    "dt": 0.01,
+    "noise_level": 0.01,
+    "initial_conditions": "random"
+  },
+  "analysis": {
+    "compute_synchronization": true,
+    "compute_connectivity": true,
+    "save_animations": false
+  },
+  "visualization": {
+    "plot_topology": true,
+    "plot_dynamics": true,
+    "plot_synchronization": true,
+    "save_plots": true
+  }
+}
